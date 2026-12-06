@@ -1,0 +1,1130 @@
+<mxfile host="app.diagrams.net" pages="5">
+  <diagram id="new0" name="1 · Modelo completo">
+    <mxGraphModel dx="2177" dy="1407" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="3400" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jdQyJqX3NnyUoSB94Nfr-5" parent="1" style="shape=folder;fontStyle=1;tabWidth=174;tabHeight=29;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;strokeWidth=3;fillColor=none;" value="org.juego.modelo.entidades" vertex="1">
+          <mxGeometry height="904" width="2903" x="-21" y="-28" as="geometry" />
+        </mxCell>
+        <mxCell id="jdQyJqX3NnyUoSB94Nfr-6" parent="jdQyJqX3NnyUoSB94Nfr-5" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="632.8" relative="1" width="2903.000000000001" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Orco" parent="jdQyJqX3NnyUoSB94Nfr-5" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Orco" vertex="1">
+          <mxGeometry height="67" width="186.93560606060603" x="1880.3522727272725" y="256" as="geometry">
+            <mxRectangle height="30" width="100" x="1852" y="1030" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Orco_part2" parent="Orco" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="1" width="186.93560606060603" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Orco_part3" parent="Orco" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Orco(nombre : String, vidaMaxima : int, nivel : int)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="186.93560606060603" y="27" as="geometry" />
+        </mxCell>
+        <mxCell id="Dragon" parent="jdQyJqX3NnyUoSB94Nfr-5" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Dragon" vertex="1">
+          <mxGeometry height="66" width="197.93181818181816" x="2185.247245179063" y="226" as="geometry">
+            <mxRectangle height="30" width="100" x="2420" y="1030" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dragon_part2" parent="Dragon" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry width="197.93181818181816" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Dragon_part3" parent="Dragon" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Dragon(nombre : String, vidaMaxima : int, nivel : int)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="197.93181818181816" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="sob" parent="jdQyJqX3NnyUoSB94Nfr-5" style="text;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=15;" value="Sobrecarga: atacar(objetivo) llama a atacar(objetivo, 0). Ambas versiones devuelven la vida que perdió el objetivo." vertex="1">
+          <mxGeometry height="45" width="301" x="53" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="jdQyJqX3NnyUoSB94Nfr-3" parent="1" style="shape=folder;fontStyle=1;tabWidth=170;tabHeight=31;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;strokeWidth=3;fillColor=none;" value="org.juego.modelo.mundo" vertex="1">
+          <mxGeometry height="904" width="3220" x="-153" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="jdQyJqX3NnyUoSB94Nfr-4" parent="jdQyJqX3NnyUoSB94Nfr-3" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="632.8" relative="1" width="3220.0000000000014" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RegistroCombate" parent="jdQyJqX3NnyUoSB94Nfr-3" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="«record» RegistroCombate" vertex="1">
+          <mxGeometry height="114" width="397" x="2481.5" y="658" as="geometry">
+            <mxRectangle height="30" width="100" x="2020" y="1360" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RegistroCombate_part1" parent="RegistroCombate" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- atacante : String {readOnly}&lt;/div&gt;&lt;div&gt;- objetivo : String {readOnly}&lt;/div&gt;&lt;div&gt;- danio : int {readOnly}&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="397" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="RegistroCombate_part2" parent="RegistroCombate" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="397" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="RegistroCombate_part3" parent="RegistroCombate" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ RegistroCombate(atacante : String, objetivo : String, danio : int)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="397" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Mazmorra" parent="jdQyJqX3NnyUoSB94Nfr-3" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Mazmorra" vertex="1">
+          <mxGeometry height="284" width="556" x="2322.5" y="149" as="geometry">
+            <mxRectangle height="30" width="100" x="1980" y="620" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mazmorra_part1" parent="Mazmorra" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- equipo : Equipo&lt;/div&gt;&lt;div&gt;- enemigos : Enemigo [0..*]&lt;/div&gt;&lt;div&gt;- historial : RegistroCombate [0..*]&lt;/div&gt;&lt;div&gt;- suelo : Objeto [0..*]&lt;/div&gt;&lt;div&gt;- terminada : boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="556" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Mazmorra_part2" parent="Mazmorra" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="556" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="Mazmorra_part3" parent="Mazmorra" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Mazmorra(equipo : Equipo, enemigos : Enemigo [0..*])&lt;/div&gt;&lt;div&gt;- primerEnemigoVivo() : Enemigo&lt;/div&gt;&lt;div&gt;- primerPersonajeVivo(miembros : Personaje [0..*]) : Personaje&lt;/div&gt;&lt;div&gt;- actualizarFin() : void&lt;/div&gt;&lt;div&gt;- registrarAtaque(atacante : Combatiente, objetivo : Combatiente) : void&lt;/div&gt;&lt;div&gt;+ ejecutarRonda() : void&lt;/div&gt;&lt;div&gt;+ haTerminado() : boolean&lt;/div&gt;&lt;div&gt;+ getHistorial() : RegistroCombate [0..*]&lt;/div&gt;&lt;div&gt;+ getObjetosEnSuelo() : Objeto [0..*]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="159" width="556" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mazmorra_RegistroCombate" edge="1" parent="jdQyJqX3NnyUoSB94Nfr-3" source="Mazmorra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;startArrow=diamond;startFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="RegistroCombate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mazmorra_RegistroCombate0" connectable="0" parent="rel_Mazmorra_RegistroCombate" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.88" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mazmorra_RegistroCombate1" connectable="0" parent="rel_Mazmorra_RegistroCombate" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="13" as="geometry">
+            <mxPoint x="-23" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Mazmorra_RegistroCombate2" connectable="0" parent="rel_Mazmorra_RegistroCombate" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="historial" vertex="1">
+          <mxGeometry relative="1" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Guerrero" vertex="1">
+          <mxGeometry height="114" width="452" x="65" y="95" as="geometry">
+            <mxRectangle height="30" width="100" x="407.5" y="881" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Guerrero_part1" parent="Guerrero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- fuerza : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="452" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero_part2" parent="Guerrero" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="452" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero_part3" parent="Guerrero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Guerrero(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int, fuerza : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="Mago" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Mago" vertex="1">
+          <mxGeometry height="148" width="452" x="555" y="95" as="geometry">
+            <mxRectangle height="30" width="100" x="927.5" y="881" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mago_part1" parent="Mago" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;- COSTO_MANA : int = 10&lt;/u&gt; {readOnly}&lt;/div&gt;&lt;div&gt;- poderMagico : int&lt;/div&gt;&lt;div&gt;- mana : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Mago_part2" parent="Mago" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="452" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="Mago_part3" parent="Mago" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Mago(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int, poderMagico : int, mana : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Arquero" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Arquero" vertex="1">
+          <mxGeometry height="148" width="452" x="1045" y="95" as="geometry">
+            <mxRectangle height="30" width="100" x="1447.5" y="881" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Arquero_part1" parent="Arquero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;- CONSUMO_FLECHA : int = 1&lt;/u&gt; {readOnly}&lt;/div&gt;&lt;div&gt;- punteria : int&lt;/div&gt;&lt;div&gt;- flechas : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Arquero_part2" parent="Arquero" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="452" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="Arquero_part3" parent="Arquero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Arquero(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int, punteria : int, flechas : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Personaje&lt;/i&gt;" vertex="1">
+          <mxGeometry height="182" width="485" x="365" y="445" as="geometry">
+            <mxRectangle height="30" width="100" x="747.5" y="639" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Personaje_part1" parent="Personaje" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- inventario : Inventario [0..1]&lt;/div&gt;&lt;div&gt;- armaEquipada : Arma [0..1]&lt;/div&gt;&lt;div&gt;- equipoActual : Equipo [0..1]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="485" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje_part2" parent="Personaje" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="485" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje_part3" parent="Personaje" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Personaje(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int)&lt;/div&gt;&lt;div&gt;+ equiparArma(arma : Arma) : void&lt;/div&gt;&lt;div&gt;+ curar(cantidad : int) : void&lt;/div&gt;&lt;div&gt;+ asignarEquipo(equipo : Equipo) : void&lt;/div&gt;&lt;div&gt;+ destruirInventario() : Objeto [0..*]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="485" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Enemigo" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Enemigo&lt;/i&gt;" vertex="1">
+          <mxGeometry height="114" width="301" x="1889" y="475" as="geometry">
+            <mxRectangle height="30" width="100" x="2080" y="734" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Enemigo_part1" parent="Enemigo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- ataqueBase : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="301" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Enemigo_part2" parent="Enemigo" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="301" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Enemigo_part3" parent="Enemigo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Enemigo(nombre : String, vidaMaxima : int, nivel : int, ataqueBase : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="301" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="Combatiente" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Combatiente&lt;/i&gt;" vertex="1">
+          <mxGeometry height="233" width="390" x="1200" y="430" as="geometry">
+            <mxRectangle height="30" width="100" x="1136" y="294" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Combatiente_part1" parent="Combatiente" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- nombre : String&lt;/div&gt;&lt;div&gt;- vidaActual : int&lt;/div&gt;&lt;div&gt;- vidaMaxima : int&lt;/div&gt;&lt;div&gt;- nivel : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="390" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Combatiente_part2" parent="Combatiente" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="390" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Combatiente_part3" parent="Combatiente" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Combatiente(nombre : String, vidaMaxima : int, nivel : int)&lt;/div&gt;&lt;div&gt;+ estaVivo() : boolean&lt;/div&gt;&lt;div&gt;+ recibirDano(cantidad : int) : void&lt;/div&gt;&lt;div&gt;+ atacar(objetivo : Combatiente) : int&lt;/div&gt;&lt;div&gt;+ atacar(objetivo : Combatiente, bonus : int) : int&lt;/div&gt;&lt;div&gt;&lt;i&gt;+ calcularAtaque() : int&lt;/i&gt;&lt;/div&gt;&lt;div&gt;# setVidaActual(vida : int) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="390" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="Equipo" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Equipo" vertex="1">
+          <mxGeometry height="165" width="425" x="77" y="1134" as="geometry">
+            <mxRectangle height="30" width="100" x="160" y="620" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Equipo_part1" parent="Equipo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;- MAX_MIEMBROS : int = 3&lt;/u&gt; {readOnly}&lt;/div&gt;&lt;div&gt;- miembros : Personaje [0..*]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="425" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Equipo_part2" parent="Equipo" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="425" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Equipo_part3" parent="Equipo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Equipo()&lt;/div&gt;&lt;div&gt;+ agregarMiembro(personaje : Personaje) : void&lt;/div&gt;&lt;div&gt;+ removerMiembro(personaje : Personaje) : boolean&lt;/div&gt;&lt;div&gt;+ obtenerMiembros() : Personaje [0..*]&lt;/div&gt;&lt;div&gt;+ disolver() : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="425" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="Inventario" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Inventario" vertex="1">
+          <mxGeometry height="165" width="390" x="737" y="1149" as="geometry">
+            <mxRectangle height="30" width="100" x="930" y="620" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Inventario_part1" parent="Inventario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- capacidadMaxima : int&lt;/div&gt;&lt;div&gt;- contenido : Objeto [0..*]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="390" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Inventario_part2" parent="Inventario" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="390" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Inventario_part3" parent="Inventario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Inventario(capacidadMaxima : int)&lt;/div&gt;&lt;div&gt;+ agregar(objeto : Objeto) : void&lt;/div&gt;&lt;div&gt;+ quitar(objeto : Objeto) : boolean&lt;/div&gt;&lt;div&gt;+ obtenerPesoActual() : int&lt;/div&gt;&lt;div&gt;+ listarContenido() : Objeto [0..*]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="390" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Arma" vertex="1">
+          <mxGeometry height="97" width="340" x="357" y="1624" as="geometry">
+            <mxRectangle height="30" width="100" x="490" y="1770" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Arma_part1" parent="Arma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- danioBase : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="340" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma_part2" parent="Arma" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="340" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma_part3" parent="Arma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Arma(nombre : String, peso : int, danioBase : int)&lt;/div&gt;&lt;div&gt;+ usar(personaje : Personaje) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="340" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="Objeto" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Objeto&lt;/i&gt;" vertex="1">
+          <mxGeometry height="114" width="275" x="797" y="1529" as="geometry">
+            <mxRectangle height="30" width="100" x="1200" y="1400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Objeto_part1" parent="Objeto" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- nombre : String&lt;/div&gt;&lt;div&gt;- peso : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="275" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Objeto_part2" parent="Objeto" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="275" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Objeto_part3" parent="Objeto" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Objeto(nombre : String, peso : int)&lt;/div&gt;&lt;div&gt;&lt;i&gt;+ usar(personaje : Personaje) : void&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="275" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="Pocion" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Pocion" vertex="1">
+          <mxGeometry height="97" width="342" x="1112" y="1779" as="geometry">
+            <mxRectangle height="30" width="100" x="1860" y="1770" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pocion_part1" parent="Pocion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- vidaRestaurada : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="342" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Pocion_part2" parent="Pocion" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="342" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Pocion_part3" parent="Pocion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Pocion(nombre : String, peso : int, vidaRestaurada : int)&lt;/div&gt;&lt;div&gt;+ usar(personaje : Personaje) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="342" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Guerrero_Personaje" edge="1" parent="1" source="Guerrero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="Personaje">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mago_Personaje" edge="1" parent="1" source="Mago" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=0.5;exitY=1;entryX=0.682;entryY=-0.003;entryDx=0;entryDy=0;entryPerimeter=0;" target="Personaje">
+          <mxGeometry relative="1" x="-0.1279" as="geometry">
+            <Array as="points">
+              <mxPoint x="722.1" y="243" />
+              <mxPoint x="722.1" y="333.9" />
+              <mxPoint x="695.8" y="333.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Arquero_Personaje" edge="1" parent="1" source="Arquero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=0.5;exitY=1;entryX=0.85;entryY=0.005;entryDx=0;entryDy=0;entryPerimeter=0;" target="Personaje">
+          <mxGeometry relative="1" x="0.2432" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Orco_Enemigo" edge="1" parent="1" source="Orco" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="Enemigo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Dragon_Enemigo" edge="1" parent="1" source="Dragon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=0.5;exitY=1;" target="Enemigo">
+          <mxGeometry relative="1" x="0.0855" as="geometry">
+            <Array as="points">
+              <mxPoint x="2277" y="388.5" />
+              <mxPoint x="2103.6" y="388.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Personaje_Combatiente" edge="1" parent="1" source="Personaje" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=1;exitY=.4;entryX=0;entryY=.4;" target="Combatiente">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Enemigo_Combatiente" edge="1" parent="1" source="Enemigo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=0;exitY=.4;entryX=1;entryY=.4;" target="Combatiente">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Pocion_Objeto" edge="1" parent="1" source="Pocion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="Objeto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Arma_Objeto" edge="1" parent="1" source="Arma" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=block;endFill=0;exitX=1;exitY=.5;entryX=0;entryY=.5;" target="Objeto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Equipo_Personaje" edge="1" parent="1" source="Equipo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;startArrow=diamond;startFill=0;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="Personaje">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="780" />
+              <mxPoint x="715" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Equipo_Personaje0" connectable="0" parent="rel_Equipo_Personaje" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.881" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Equipo_Personaje1" connectable="0" parent="rel_Equipo_Personaje" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..3" vertex="1">
+          <mxGeometry relative="1" x="0.881" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Personaje_Inventario" edge="1" parent="1" source="Personaje_part3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;startArrow=diamond;startFill=1;endArrow=none;exitX=0.573;exitY=1.01;entryX=0.5;entryY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="Inventario">
+          <mxGeometry relative="1" x="-0.0891" as="geometry">
+            <Array as="points">
+              <mxPoint x="642.9" y="780" />
+              <mxPoint x="932" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Personaje_Inventario0" connectable="0" parent="rel_Personaje_Inventario" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8791" y="13" as="geometry">
+            <mxPoint x="-9" y="-35" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Personaje_Inventario1" connectable="0" parent="rel_Personaje_Inventario" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.8662" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Personaje_Arma" edge="1" parent="1" source="Personaje" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=open;exitX=0;exitY=.6;entryX=0;entryY=.5;" target="Arma">
+          <mxGeometry relative="1" x="-0.0002" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="554.2" />
+              <mxPoint x="40" y="1672.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Personaje_Arma0" connectable="0" parent="rel_Personaje_Arma" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.8796" y="13" as="geometry">
+            <mxPoint x="47" y="-28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Personaje_Arma1" connectable="0" parent="rel_Personaje_Arma" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Inventario_Objeto" edge="1" parent="1" source="Inventario" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;startArrow=diamond;startFill=0;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="Objeto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Inventario_Objeto0" connectable="0" parent="rel_Inventario_Objeto" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.88" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Inventario_Objeto1" connectable="0" parent="rel_Inventario_Objeto" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="13" as="geometry">
+            <mxPoint x="-27" y="-25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Enemigo" edge="1" parent="1" source="Mazmorra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;startArrow=diamond;startFill=0;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="Enemigo">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <Array as="points">
+              <mxPoint x="2447.5" y="720.3" />
+              <mxPoint x="2039.5" y="720.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Enemigo0" connectable="0" parent="rel_Mazmorra_Enemigo" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.857" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Enemigo1" connectable="0" parent="rel_Mazmorra_Enemigo" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.8549" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Equipo" edge="1" parent="1" source="Mazmorra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;endArrow=open;exitX=0;exitY=.8;entryX=.55;entryY=1;" target="Equipo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1907" y="1361.2" />
+              <mxPoint x="1907" y="1454" />
+              <mxPoint x="310.8" y="1454" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Equipo0" connectable="0" parent="rel_Mazmorra_Equipo" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.8798" y="13" as="geometry">
+            <mxPoint x="83" y="-26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Equipo1" connectable="0" parent="rel_Mazmorra_Equipo" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Objeto" edge="1" parent="1" source="Mazmorra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;startArrow=diamond;startFill=0;endArrow=none;exitX=.18;exitY=1;entryX=1;entryY=.5;" target="Objeto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Objeto0" connectable="0" parent="rel_Mazmorra_Objeto" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.88" y="13" as="geometry">
+            <mxPoint x="-9" y="-72" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Objeto1" connectable="0" parent="rel_Mazmorra_Objeto" style="edgeLabel;html=1;fontSize=14;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="13" as="geometry">
+            <mxPoint x="-70" y="-30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Objeto_Personaje" edge="1" parent="1" source="Objeto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=.85;exitY=0;entryX=1;entryY=.9;" target="Personaje">
+          <mxGeometry relative="1" x="0.0002" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030.8" y="1402.2" />
+              <mxPoint x="1641" y="1402.2" />
+              <mxPoint x="1641" y="740" />
+              <mxPoint x="1120" y="740" />
+              <mxPoint x="1120" y="608.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Mazmorra_Combatiente" edge="1" parent="1" source="Mazmorra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=.13;exitY=0;entryX=.8;entryY=1;" target="Combatiente">
+          <mxGeometry relative="1" x="-0.1395" as="geometry">
+            <Array as="points">
+              <mxPoint x="2231" y="1136" />
+              <mxPoint x="2231" y="813.7" />
+              <mxPoint x="1512" y="813.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Personaje_Objeto" edge="1" parent="1" source="Personaje_part3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=0.703;exitY=1.02;entryX=.12;entryY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="Objeto">
+          <mxGeometry relative="1" x="-0.0718" as="geometry">
+            <Array as="points">
+              <mxPoint x="706" y="625.1" />
+              <mxPoint x="706.5" y="633.8" />
+              <mxPoint x="706.5" y="1374.2" />
+              <mxPoint x="830" y="1374.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_Pocion_Inventario" edge="1" parent="1" source="Pocion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=.5;entryX=1;entryY=.8;" target="Inventario">
+          <mxGeometry relative="1" x="0.0003" as="geometry">
+            <Array as="points">
+              <mxPoint x="1837" y="1827.5" />
+              <mxPoint x="1837" y="1281" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="new1" name="2 · Dependencias de Main">
+    <mxGraphModel grid="1" page="1" pageWidth="2000" pageHeight="2050">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Main" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Main" vertex="1">
+          <mxGeometry height="85.0" width="380" x="90" y="700" as="geometry">
+            <mxRectangle height="30" width="100" x="1852" y="1030" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Main_part1" parent="Main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="23" width="380" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Main_part2" parent="Main" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="380" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Main_part3" parent="Main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;+ main(args : String [*]) : void&lt;/u&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="28" width="380" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma" parent="1" vertex="1" value="Arma" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="65" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Arma" parent="1" edge="1" source="Main" target="Arma" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.0667;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Arquero" parent="1" vertex="1" value="Arquero" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="170" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Arquero" parent="1" edge="1" source="Main" target="Arquero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.1333;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Dragon" parent="1" vertex="1" value="Dragon" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="275" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Dragon" parent="1" edge="1" source="Main" target="Dragon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.2000;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Enemigo" parent="1" vertex="1" value="Enemigo" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="380" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Enemigo" parent="1" edge="1" source="Main" target="Enemigo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.2667;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Equipo" parent="1" vertex="1" value="Equipo" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="485" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Equipo" parent="1" edge="1" source="Main" target="Equipo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.3333;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero" parent="1" vertex="1" value="Guerrero" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="590" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Guerrero" parent="1" edge="1" source="Main" target="Guerrero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.4000;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Inventario" parent="1" vertex="1" value="Inventario" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="695" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Inventario" parent="1" edge="1" source="Main" target="Inventario" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.4667;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mago" parent="1" vertex="1" value="Mago" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="800" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Mago" parent="1" edge="1" source="Main" target="Mago" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.5333;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mazmorra" parent="1" vertex="1" value="Mazmorra" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="905" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Mazmorra" parent="1" edge="1" source="Main" target="Mazmorra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.6000;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Objeto" parent="1" vertex="1" value="Objeto" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="1010" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Objeto" parent="1" edge="1" source="Main" target="Objeto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.6667;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Orco" parent="1" vertex="1" value="Orco" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="1115" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Orco" parent="1" edge="1" source="Main" target="Orco" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.7333;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje" parent="1" vertex="1" value="Personaje" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="1220" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Personaje" parent="1" edge="1" source="Main" target="Personaje" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.8000;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Pocion" parent="1" vertex="1" value="Pocion" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="1325" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_Pocion" parent="1" edge="1" source="Main" target="Pocion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.8667;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RegistroCombate" parent="1" vertex="1" value="RegistroCombate" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="1430" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_Main_RegistroCombate" parent="1" edge="1" source="Main" target="RegistroCombate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.9333;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nota" parent="1" vertex="1" value="Las flechas discontinuas indican dependencias de uso. Cada destino corresponde a una clase del proyecto utilizada por Main." style="text;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=15;">
+          <mxGeometry x="45" y="32" width="1000" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="new2" name="3 · Dependencias de JuegoTest">
+    <mxGraphModel grid="1" page="1" pageWidth="2000" pageHeight="2050">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JuegoTest" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="JuegoTest" vertex="1">
+          <mxGeometry height="145.0" width="380" x="90" y="700" as="geometry">
+            <mxRectangle height="30" width="100" x="1852" y="1030" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JuegoTest_part1" parent="JuegoTest" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="23" width="380" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="JuegoTest_part2" parent="JuegoTest" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="380" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JuegoTest_part3" parent="JuegoTest" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;~ guerreroAtacaAlOrco() : void&lt;/div&gt;&lt;div&gt;~ pocionCuraYDesapareceDelInventario() : void&lt;/div&gt;&lt;div&gt;~ guardarUnArmaAumentaElPeso() : void&lt;/div&gt;&lt;div&gt;~ personajeCambiaDeEquipo() : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="88" width="380" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma" parent="1" vertex="1" value="Arma" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="65" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_JuegoTest_Arma" parent="1" edge="1" source="JuegoTest" target="Arma" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.1429;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Equipo" parent="1" vertex="1" value="Equipo" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="170" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_JuegoTest_Equipo" parent="1" edge="1" source="JuegoTest" target="Equipo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.2857;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero" parent="1" vertex="1" value="Guerrero" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="275" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_JuegoTest_Guerrero" parent="1" edge="1" source="JuegoTest" target="Guerrero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.4286;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Inventario" parent="1" vertex="1" value="Inventario" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="380" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_JuegoTest_Inventario" parent="1" edge="1" source="JuegoTest" target="Inventario" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.5714;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Orco" parent="1" vertex="1" value="Orco" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="485" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_JuegoTest_Orco" parent="1" edge="1" source="JuegoTest" target="Orco" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.7143;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Pocion" parent="1" vertex="1" value="Pocion" style="rounded=0;align=center;fontSize=15;fillColor=#ffffff;">
+          <mxGeometry x="1150" y="590" width="320" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_JuegoTest_Pocion" parent="1" edge="1" source="JuegoTest" target="Pocion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;startSize=12;endSize=12;dashed=1;endArrow=open;exitX=1;exitY=0.8571;entryX=0;entryY=.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nota" parent="1" vertex="1" value="Las flechas discontinuas indican dependencias de uso. Cada destino corresponde a una clase del proyecto utilizada por JuegoTest." style="text;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=15;">
+          <mxGeometry x="45" y="32" width="1000" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4 · Clases y herencia" id="p0">
+    <mxGraphModel dx="1259" dy="714" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="3200" pageHeight="2100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" style="" />
+        <mxCell id="1" parent="0" style="" />
+        <mxCell id="p1" parent="1" style="shape=folder;tabWidth=360;tabHeight=35;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontSize=13;fontStyle=1;fillColor=none;strokeColor=#718096;" value="org.juego.modelo.entidades" vertex="1">
+          <mxGeometry height="1029.5" width="2525" x="344" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="shape=folder;tabWidth=360;tabHeight=35;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontSize=13;fontStyle=1;fillColor=none;strokeColor=#718096;" value="org.juego.modelo.mundo" vertex="1">
+          <mxGeometry height="720" width="2249.5" x="407.5" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="Combatiente" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Combatiente&lt;/i&gt;" vertex="1">
+          <mxGeometry height="233" width="880" x="1136" y="294" as="geometry">
+            <mxRectangle height="30" width="100" x="1136" y="294" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Combatiente_part1" parent="Combatiente" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- nombre : String&lt;/div&gt;&lt;div&gt;- vidaActual : int&lt;/div&gt;&lt;div&gt;- vidaMaxima : int&lt;/div&gt;&lt;div&gt;- nivel : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="880" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Combatiente_part2" parent="Combatiente" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="880" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Combatiente_part3" parent="Combatiente" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Combatiente(nombre : String, vidaMaxima : int, nivel : int)&lt;/div&gt;&lt;div&gt;+ estaVivo() : boolean&lt;/div&gt;&lt;div&gt;+ recibirDano(cantidad : int) : void&lt;/div&gt;&lt;div&gt;+ atacar(objetivo : Combatiente) : int&lt;/div&gt;&lt;div&gt;+ atacar(objetivo : Combatiente, bonus : int) : int&lt;/div&gt;&lt;div&gt;&lt;i&gt;+ calcularAtaque() : int&lt;/i&gt;&lt;/div&gt;&lt;div&gt;# setVidaActual(vida : int) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="880" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="Sobrecarga: atacar(objetivo) llama a atacar(objetivo, 0). Las dos versiones devuelven los puntos de vida que perdió el objetivo." vertex="1">
+          <mxGeometry height="104" width="229.5" x="2038" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Personaje&lt;/i&gt;" vertex="1">
+          <mxGeometry height="182" width="700" x="747.5" y="639" as="geometry">
+            <mxRectangle height="30" width="100" x="747.5" y="639" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Personaje_part1" parent="Personaje" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- inventario : Inventario [0..1]&lt;/div&gt;&lt;div&gt;- armaEquipada : Arma [0..1]&lt;/div&gt;&lt;div&gt;- equipoActual : Equipo [0..1]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="700" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje_part2" parent="Personaje" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="700" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje_part3" parent="Personaje" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Personaje(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int)&lt;/div&gt;&lt;div&gt;+ equiparArma(arma : Arma) : void&lt;/div&gt;&lt;div&gt;+ curar(cantidad : int) : void&lt;/div&gt;&lt;div&gt;+ asignarEquipo(equipo : Equipo) : void&lt;/div&gt;&lt;div&gt;+ destruirInventario() : Objeto [0..*]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="700" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Enemigo" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Enemigo&lt;/i&gt;" vertex="1">
+          <mxGeometry height="114" width="490" x="2080" y="734" as="geometry">
+            <mxRectangle height="30" width="100" x="2080" y="734" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Enemigo_part1" parent="Enemigo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- ataqueBase : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="490" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Enemigo_part2" parent="Enemigo" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="490" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Enemigo_part3" parent="Enemigo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Enemigo(nombre : String, vidaMaxima : int, nivel : int, ataqueBase : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="490" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Guerrero" vertex="1">
+          <mxGeometry height="114" width="452" x="407.5" y="881" as="geometry">
+            <mxRectangle height="30" width="100" x="407.5" y="881" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Guerrero_part1" parent="Guerrero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- fuerza : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="452" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero_part2" parent="Guerrero" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="452" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Guerrero_part3" parent="Guerrero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Guerrero(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int, fuerza : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="Guerrero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Personaje">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="633.5" y="847" />
+              <mxPoint x="1097.5" y="847" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mago" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Mago" vertex="1">
+          <mxGeometry height="148" width="452" x="927.5" y="881" as="geometry">
+            <mxRectangle height="30" width="100" x="927.5" y="881" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mago_part1" parent="Mago" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;- COSTO_MANA : int = 10&lt;/u&gt; {readOnly}&lt;/div&gt;&lt;div&gt;- poderMagico : int&lt;/div&gt;&lt;div&gt;- mana : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Mago_part2" parent="Mago" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="452" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="Mago_part3" parent="Mago" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Mago(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int, poderMagico : int, mana : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="Mago" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Personaje">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1153.5" y="847" />
+              <mxPoint x="1097.5" y="847" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Arquero" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Arquero" vertex="1">
+          <mxGeometry height="148" width="452" x="1447.5" y="881" as="geometry">
+            <mxRectangle height="30" width="100" x="1447.5" y="881" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Arquero_part1" parent="Arquero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;- CONSUMO_FLECHA : int = 1&lt;/u&gt; {readOnly}&lt;/div&gt;&lt;div&gt;- punteria : int&lt;/div&gt;&lt;div&gt;- flechas : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Arquero_part2" parent="Arquero" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="452" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="Arquero_part3" parent="Arquero" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Arquero(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int, punteria : int, flechas : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="452" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="Arquero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Personaje">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1673.5" y="847" />
+              <mxPoint x="1097.5" y="847" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Orco" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Orco" vertex="1">
+          <mxGeometry height="97" width="380" x="1852" y="1030" as="geometry">
+            <mxRectangle height="30" width="100" x="1852" y="1030" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Orco_part1" parent="Orco" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="23" width="380" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Orco_part2" parent="Orco" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="380" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Orco_part3" parent="Orco" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Orco(nombre : String, vidaMaxima : int, nivel : int)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="380" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="Dragon" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Dragon" vertex="1">
+          <mxGeometry height="97" width="380" x="2420" y="1030" as="geometry">
+            <mxRectangle height="30" width="100" x="2420" y="1030" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dragon_part1" parent="Dragon" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="23" width="380" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Dragon_part2" parent="Dragon" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="380" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Dragon_part3" parent="Dragon" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Dragon(nombre : String, vidaMaxima : int, nivel : int)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="380" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="Orco" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Enemigo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2042" y="970" />
+              <mxPoint x="2324" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="Dragon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Enemigo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2610" y="970" />
+              <mxPoint x="2324" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="Personaje" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="Combatiente">
+          <mxGeometry relative="1" x="0.2695" as="geometry">
+            <Array as="points">
+              <mxPoint x="1097.5" y="574.5" />
+              <mxPoint x="1356" y="574.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="Enemigo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Combatiente">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2324" y="690" />
+              <mxPoint x="1540" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Objeto" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Objeto&lt;/i&gt;" vertex="1">
+          <mxGeometry height="114" width="760" x="1200" y="1400" as="geometry">
+            <mxRectangle height="30" width="100" x="1200" y="1400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Objeto_part1" parent="Objeto" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- nombre : String&lt;/div&gt;&lt;div&gt;- peso : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="760" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Objeto_part2" parent="Objeto" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="760" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Objeto_part3" parent="Objeto" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Objeto(nombre : String, peso : int)&lt;/div&gt;&lt;div&gt;&lt;i&gt;+ usar(personaje : Personaje) : void&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="760" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Arma" vertex="1">
+          <mxGeometry height="97" width="720" x="490" y="1770" as="geometry">
+            <mxRectangle height="30" width="100" x="490" y="1770" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Arma_part1" parent="Arma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- danioBase : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="720" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma_part2" parent="Arma" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="720" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Arma_part3" parent="Arma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Arma(nombre : String, peso : int, danioBase : int)&lt;/div&gt;&lt;div&gt;+ usar(personaje : Personaje) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="720" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="Arma" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Objeto">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="1700" />
+              <mxPoint x="1580" y="1700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pocion" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Pocion" vertex="1">
+          <mxGeometry height="97" width="720" x="1860" y="1770" as="geometry">
+            <mxRectangle height="30" width="100" x="1860" y="1770" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pocion_part1" parent="Pocion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- vidaRestaurada : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="720" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Pocion_part2" parent="Pocion" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="720" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="Pocion_part3" parent="Pocion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Pocion(nombre : String, peso : int, vidaRestaurada : int)&lt;/div&gt;&lt;div&gt;+ usar(personaje : Personaje) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="720" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="Pocion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1" target="Objeto">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2220" y="1700" />
+              <mxPoint x="1580" y="1700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="5 · Relaciones y multiplicidades" id="p1">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="3200" pageHeight="2100">
+      <root>
+        <mxCell id="0" style="" />
+        <mxCell id="1" parent="0" style="" />
+        <mxCell id="p1" parent="1" vertex="1" value="org.juego.modelo.entidades" style="shape=folder;tabWidth=360;tabHeight=35;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontSize=13;fontStyle=1;fillColor=#f5f8fb;strokeColor=#718096;">
+          <mxGeometry x="50.0" y="40.0" width="3070.0" height="350.0" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" vertex="1" value="org.juego.modelo.mundo" style="shape=folder;tabWidth=360;tabHeight=35;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontSize=13;fontStyle=1;fillColor=#f5f8fb;strokeColor=#718096;">
+          <mxGeometry x="50.0" y="490.0" width="3070.0" height="1420.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje" parent="1" vertex="1" value="&lt;i&gt;Personaje&lt;/i&gt;" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="840.0" y="85.0" width="550.0" height="199" as="geometry">
+            <mxRectangle width="100" height="30" x="840.0" y="85.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Enemigo" parent="1" vertex="1" value="&lt;i&gt;Enemigo&lt;/i&gt;" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="2180.0" y="180.0" width="460.0" height="114" as="geometry">
+            <mxRectangle width="100" height="30" x="2180.0" y="180.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Equipo" parent="1" vertex="1" value="Equipo" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="160.0" y="620.0" width="670.0" height="165" as="geometry">
+            <mxRectangle width="100" height="30" x="160.0" y="620.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Inventario" parent="1" vertex="1" value="Inventario" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="930.0" y="620.0" width="660.0" height="165" as="geometry">
+            <mxRectangle width="100" height="30" x="930.0" y="620.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mazmorra" parent="1" vertex="1" value="Mazmorra" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="1980.0" y="620.0" width="800.0" height="284" as="geometry">
+            <mxRectangle width="100" height="30" x="1980.0" y="620.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Objeto" parent="1" vertex="1" value="&lt;i&gt;Objeto&lt;/i&gt;" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="980.0" y="1360.0" width="500.0" height="114" as="geometry">
+            <mxRectangle width="100" height="30" x="980.0" y="1360.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RegistroCombate" parent="1" vertex="1" value="«record» RegistroCombate" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="2020.0" y="1360.0" width="720.0" height="114" as="geometry">
+            <mxRectangle width="100" height="30" x="2020.0" y="1360.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Arma" parent="1" vertex="1" value="Arma" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;">
+          <mxGeometry x="170.0" y="1360.0" width="390.0" height="114" as="geometry">
+            <mxRectangle width="100" height="30" x="170.0" y="1360.0" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="Personaje" target="Inventario" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;startArrow=diamond;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3l0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3l1" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3l2" value="inventario" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" parent="1" edge="1" source="Equipo" target="Personaje" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;startArrow=diamond;startFill=0;startSize=14;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="494.0" y="422.0" />
+              <mxPoint x="970.0" y="422.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4l0" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e4">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4l1" value="0..3" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e4">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4l2" value="miembros" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e4">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" parent="1" edge="1" source="Mazmorra" target="Enemigo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;startArrow=diamond;startFill=0;startSize=14;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5l0" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e5">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5l1" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e5">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5l2" value="enemigos" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e5">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" parent="1" edge="1" source="Inventario" target="Objeto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;startArrow=diamond;startFill=0;startSize=14;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6l0" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e6">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6l1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e6">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6l2" value="contenido" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e6">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" parent="1" edge="1" source="Mazmorra" target="RegistroCombate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;startArrow=diamond;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7l0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e7">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7l1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e7">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7l2" value="historial" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e7">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" parent="1" edge="1" source="Mazmorra" target="Objeto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;startArrow=diamond;startFill=0;startSize=14;endArrow=none;exitX=0;exitY=0.75;entryX=1;entryY=0.5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1780.0" y="888.0" />
+              <mxPoint x="1780.0" y="1394.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8l0" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e8">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8l1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e8">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8l2" value="suelo" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e8">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" parent="1" edge="1" source="Mazmorra" target="Equipo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0.2;exitY=1;entryX=0.6;entryY=1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2140.0" y="1146.0" />
+              <mxPoint x="562.0" y="1146.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9l0" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e9">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9l1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e9">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9l2" value="equipo" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e9">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" parent="1" edge="1" source="Personaje" target="Arma" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34465a;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110.0" y="244.0" />
+              <mxPoint x="110.0" y="1394.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10l0" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e10">
+          <mxGeometry x="-0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10l1" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e10">
+          <mxGeometry x="0.73" y="-24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10l2" value="arma equipada" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e10">
+          <mxGeometry x="0" y="24.0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n11" parent="1" vertex="1" value="Inventario y Objeto usan agregación porque un objeto puede seguir existiendo en el suelo cuando se destruye el inventario. Personaje e Inventario usan composición porque cada personaje crea su propio inventario y lo pierde al morir." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;">
+          <mxGeometry x="160.0" y="1692.0" width="2740.0" height="130.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Personaje_part1" parent="Personaje" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- inventario : Inventario [0..1]&lt;/div&gt;&lt;div&gt;- armaEquipada : Arma [0..1]&lt;/div&gt;&lt;div&gt;- equipoActual : Equipo [0..1]&lt;/div&gt;">
+          <mxGeometry as="geometry" width="550.0" height="57" y="26" />
+        </mxCell>
+        <mxCell id="Personaje_part2" parent="Personaje" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="550.0" height="8" y="83" />
+        </mxCell>
+        <mxCell id="Personaje_part3" parent="Personaje" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Personaje(nombre : String, vidaMaxima : int, nivel : int, capacidadInventario : int)&lt;/div&gt;&lt;div&gt;+ equiparArma(arma : Arma) : void&lt;/div&gt;&lt;div&gt;+ curar(cantidad : int) : void&lt;/div&gt;&lt;div&gt;+ asignarEquipo(equipo : Equipo) : void&lt;/div&gt;&lt;div&gt;+ destruirInventario() : Objeto [0..*]&lt;/div&gt;">
+          <mxGeometry as="geometry" width="550.0" height="108" y="91" />
+        </mxCell>
+        <mxCell id="Enemigo_part1" parent="Enemigo" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- ataqueBase : int&lt;/div&gt;">
+          <mxGeometry as="geometry" width="460.0" height="23" y="26" />
+        </mxCell>
+        <mxCell id="Enemigo_part2" parent="Enemigo" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="460.0" height="8" y="49" />
+        </mxCell>
+        <mxCell id="Enemigo_part3" parent="Enemigo" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Enemigo(nombre : String, vidaMaxima : int, nivel : int, ataqueBase : int)&lt;/div&gt;&lt;div&gt;+ calcularAtaque() : int&lt;/div&gt;">
+          <mxGeometry as="geometry" width="460.0" height="57" y="57" />
+        </mxCell>
+        <mxCell id="Equipo_part1" parent="Equipo" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;- MAX_MIEMBROS : int = 3&lt;/u&gt; {readOnly}&lt;/div&gt;&lt;div&gt;- miembros : Personaje [0..*]&lt;/div&gt;">
+          <mxGeometry as="geometry" width="670.0" height="40" y="26" />
+        </mxCell>
+        <mxCell id="Equipo_part2" parent="Equipo" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="670.0" height="8" y="66" />
+        </mxCell>
+        <mxCell id="Equipo_part3" parent="Equipo" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Equipo()&lt;/div&gt;&lt;div&gt;+ agregarMiembro(personaje : Personaje) : void&lt;/div&gt;&lt;div&gt;+ removerMiembro(personaje : Personaje) : boolean&lt;/div&gt;&lt;div&gt;+ obtenerMiembros() : Personaje [0..*]&lt;/div&gt;&lt;div&gt;+ disolver() : void&lt;/div&gt;">
+          <mxGeometry as="geometry" width="670.0" height="91" y="74" />
+        </mxCell>
+        <mxCell id="Inventario_part1" parent="Inventario" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- capacidadMaxima : int&lt;/div&gt;&lt;div&gt;- contenido : Objeto [0..*]&lt;/div&gt;">
+          <mxGeometry as="geometry" width="660.0" height="40" y="26" />
+        </mxCell>
+        <mxCell id="Inventario_part2" parent="Inventario" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="660.0" height="8" y="66" />
+        </mxCell>
+        <mxCell id="Inventario_part3" parent="Inventario" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Inventario(capacidadMaxima : int)&lt;/div&gt;&lt;div&gt;+ agregar(objeto : Objeto) : void&lt;/div&gt;&lt;div&gt;+ quitar(objeto : Objeto) : boolean&lt;/div&gt;&lt;div&gt;+ obtenerPesoActual() : int&lt;/div&gt;&lt;div&gt;+ listarContenido() : Objeto [0..*]&lt;/div&gt;">
+          <mxGeometry as="geometry" width="660.0" height="91" y="74" />
+        </mxCell>
+        <mxCell id="Mazmorra_part1" parent="Mazmorra" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- equipo : Equipo&lt;/div&gt;&lt;div&gt;- enemigos : Enemigo [0..*]&lt;/div&gt;&lt;div&gt;- historial : RegistroCombate [0..*]&lt;/div&gt;&lt;div&gt;- suelo : Objeto [0..*]&lt;/div&gt;&lt;div&gt;- terminada : boolean&lt;/div&gt;">
+          <mxGeometry as="geometry" width="800.0" height="91" y="26" />
+        </mxCell>
+        <mxCell id="Mazmorra_part2" parent="Mazmorra" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="800.0" height="8" y="117" />
+        </mxCell>
+        <mxCell id="Mazmorra_part3" parent="Mazmorra" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Mazmorra(equipo : Equipo, enemigos : Enemigo [0..*])&lt;/div&gt;&lt;div&gt;- primerEnemigoVivo() : Enemigo&lt;/div&gt;&lt;div&gt;- primerPersonajeVivo(miembros : Personaje [0..*]) : Personaje&lt;/div&gt;&lt;div&gt;- actualizarFin() : void&lt;/div&gt;&lt;div&gt;- registrarAtaque(atacante : Combatiente, objetivo : Combatiente) : void&lt;/div&gt;&lt;div&gt;+ ejecutarRonda() : void&lt;/div&gt;&lt;div&gt;+ haTerminado() : boolean&lt;/div&gt;&lt;div&gt;+ getHistorial() : RegistroCombate [0..*]&lt;/div&gt;&lt;div&gt;+ getObjetosEnSuelo() : Objeto [0..*]&lt;/div&gt;">
+          <mxGeometry as="geometry" width="800.0" height="159" y="125" />
+        </mxCell>
+        <mxCell id="Objeto_part1" parent="Objeto" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- nombre : String&lt;/div&gt;&lt;div&gt;- peso : int&lt;/div&gt;">
+          <mxGeometry as="geometry" width="500.0" height="40" y="26" />
+        </mxCell>
+        <mxCell id="Objeto_part2" parent="Objeto" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="500.0" height="8" y="66" />
+        </mxCell>
+        <mxCell id="Objeto_part3" parent="Objeto" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# Objeto(nombre : String, peso : int)&lt;/div&gt;&lt;div&gt;&lt;i&gt;+ usar(personaje : Personaje) : void&lt;/i&gt;&lt;/div&gt;">
+          <mxGeometry as="geometry" width="500.0" height="40" y="74" />
+        </mxCell>
+        <mxCell id="RegistroCombate_part1" parent="RegistroCombate" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- atacante : String {readOnly}&lt;/div&gt;&lt;div&gt;- objetivo : String {readOnly}&lt;/div&gt;&lt;div&gt;- danio : int {readOnly}&lt;/div&gt;">
+          <mxGeometry as="geometry" width="720.0" height="57" y="26" />
+        </mxCell>
+        <mxCell id="RegistroCombate_part2" parent="RegistroCombate" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="720.0" height="8" y="83" />
+        </mxCell>
+        <mxCell id="RegistroCombate_part3" parent="RegistroCombate" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ RegistroCombate(atacante : String, objetivo : String, danio : int)&lt;/div&gt;">
+          <mxGeometry as="geometry" width="720.0" height="23" y="91" />
+        </mxCell>
+        <mxCell id="Arma_part1" parent="Arma" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- danioBase : int&lt;/div&gt;">
+          <mxGeometry as="geometry" width="390.0" height="23" y="26" />
+        </mxCell>
+        <mxCell id="Arma_part2" parent="Arma" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="">
+          <mxGeometry as="geometry" width="390.0" height="8" y="49" />
+        </mxCell>
+        <mxCell id="Arma_part3" parent="Arma" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Arma(nombre : String, peso : int, danioBase : int)&lt;/div&gt;&lt;div&gt;+ usar(personaje : Personaje) : void&lt;/div&gt;">
+          <mxGeometry as="geometry" width="390.0" height="57" y="57" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
