@@ -10,13 +10,16 @@
 
 La documentación javadoc esta en:
 
+https://moisestorres24.github.io/OrdinarioPOO/javadoc/
+
+
 ### Diagrama de clases
 
 El diagrama completo:
 
-![Diagrama de clases](docs/diagrama-de-clases.png)
+![Diagrama de clases](docs/diagramas/diagrama-de-clases.png)
 
-Archivo editable: [`docs/diagrama-de-clases.drawio`](docs/diagrama-de-clases.drawio) (se abre en [draw.io](https://app.diagrams.net)).
+Archivo editable: [`docs/diagramas/diagrama-de-clases.drawio`](docs/diagramas/diagrama-de-clases.drawio) (se abre en [draw.io](https://app.diagrams.net)).
 
 ## Pruebas Junit
 ```java
@@ -27,10 +30,10 @@ class JuegoTest {
         Guerrero guerrero = new Guerrero("Bruno", 20, 1, 4, 5);
         Orco orco = new Orco("Orco", 12, 1);
 
-        // el guerrero le pega al orco y guardamos el dano
+        // el guerrero le pega al orco y guardamos el daño
         int dano = guerrero.atacar(orco);
 
-        // checamos que haga 7 de dano y al orco le queden 5 de vida
+        // checamos que haga 7 de daño y al orco le queden 5 de vida
         assertEquals(7, dano);
         assertEquals(5, orco.getVidaActual());
     }
