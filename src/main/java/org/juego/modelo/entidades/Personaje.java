@@ -100,4 +100,18 @@ public abstract class Personaje extends Combatiente {
         armaEquipada = null;
         return objetos;
     }
+
+
+    @Override
+    public int atacar(Combatiente objetivo, int bonus) {
+        if (bonus < 0) {
+            return 0;
+        }
+
+        if (armaEquipada != null) {
+            bonus += armaEquipada.getDanioBase();
+        }
+
+        return super.atacar(objetivo, bonus);
+    }
 }
