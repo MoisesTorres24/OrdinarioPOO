@@ -5,7 +5,7 @@ package org.juego.modelo.entidades;
  */
 public class Mago extends Personaje {
     private static final int COSTO_MANA = 10;
-    private final int poderMagico;
+    private int poderMagico;
     private int mana;
 
     /**
